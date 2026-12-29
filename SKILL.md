@@ -5,10 +5,19 @@ description: Write true classical Chinese (not modern sentences with 之乎者�
 
 # Classical Chinese Writing
 
-Use when Xian asks for 文言/古文/经传原文, annotation, or translation of classical text. Research base: `references/research-zhuzi.md` (诸子20部, 62 sources), `references/research-xunci.md` (修辞训诂文献76条), `references/research-zhushi.md` (古诗文网等注释62条), `references/research-syntax-frequency.md` (句式分布/虚词频率/句长, 36条), `references/research-syntax-zhuzi-shiji-tangsong.md` (诸子/史记/唐宋古文句法与对话, 35条). Total 271 sources. 词汇表: `references/vocab-zhuzi.md` (老庄孙子论孟大学荀韩非墨管列吕氏春秋12部300条, 每部核心词25+标志句式5+虚词特点), `references/vocab-jingshiwen.md` (周易礼记黄帝内经心经净土三经孔子家语颜氏家训山海经左传诗经楚辞11节220条, 每节20词+句式4+文体). 释义自撰概括, 引文公版原典短句. 开源参谋与许可证: `references/open-source.md` (20项目核查; 公开仓只装MIT/Apache/Unicode与隔离CC BY-SA, NC/无许可/爬虫译注/现代词典不进仓). 频率数字带口径: 23虚词字占论语22.9%/孟子25.6%含实词用法为上限; 论语之613也532而343其270者219以211矣181; 9292句样本约10.2字/句, <10字约65.6%, >30字仅138句. 弱来源只作线索.
+Use when Xian asks for 文言/古文/经传原文, annotation, or translation of classical text. 核心流程 (2026-12-30 Xian): 给白话或故事梗概, 先用文言思维写文言, 再转译白话, 绝不白话压短. 必读: `references/wenyan-thinking-workflow.md` (九步流程+梗概扩写+完整示范), `references/mapping-baihua-wenyan.md` (白话→文言映射228条: 现代词140/句式30/心理外化18/表达对照40), `references/anti-patterns.md` (反例库14类28例). Research base: `references/research-zhuzi.md` (诸子20部, 62 sources), `references/research-xunci.md` (修辞训诂文献76条), `references/research-zhushi.md` (古诗文网等注释62条), `references/research-syntax-frequency.md` (句式分布/虚词频率/句长, 36条), `references/research-syntax-zhuzi-shiji-tangsong.md` (诸子/史记/唐宋古文句法与对话, 35条). Total 271 sources. 词汇表: `references/vocab-zhuzi.md` (老庄孙子论孟大学荀韩非墨管列吕氏春秋12部300条, 每部核心词25+标志句式5+虚词特点), `references/vocab-jingshiwen.md` (周易礼记黄帝内经心经净土三经孔子家语颜氏家训山海经左传诗经楚辞11节220条, 每节20词+句式4+文体). 释义自撰概括, 引文公版原典短句. 开源参谋与许可证: `references/open-source.md` (20项目核查; 公开仓只装MIT/Apache/Unicode与隔离CC BY-SA, NC/无许可/爬虫译注/现代词典不进仓). 频率数字带口径: 23虚词字占论语22.9%/孟子25.6%含实词用法为上限; 论语之613也532而343其270者219以211矣181; 9292句样本约10.2字/句, <10字约65.6%, >30字仅138句. 弱来源只作线索.
 
 ## Core diagnosis
 Modern fake wenyan fails three ways: 实词无古义层级 (modern words shrunk to one character), 句法无上古骨架 (modern SVO + 也矣 suffix), 篇章无文体动作 (格言腔). Fix all three.
+
+## 文言思维流程 (梗概/白话输入时必走, 详见 wenyan-thinking-workflow.md)
+白话/梗概只是材料, 不是底稿. 顺序不可倒: 材料 → 文言思维成文 → 逐句训出白话译文.
+1. 先想古人怎么记: 谁记、记给谁、记哪几笔、漏什么. 心理分析/背景解释/现代因果链先删, 只留可记之事.
+2. 选声口, 意象先行: 一篇一主腔; 意象取身边物、须能变化、与处境同构, 理藏物象变化里.
+3. 名物表+映射查表: 现代词句查 mapping-baihua-wenyan.md 换古词古句式, 心理外化为动作物象; 活用通假只用有据.
+4. 段落骨架: 每段一个功能 (场景/人物/问答/转折/收束), 梗概拆场景人物物象问答收束五件扩写, 扩具体度阻力动作链, 不扩形容词解释.
+5. 成文: 省略主语宾语, 虚词定气 (之乎也矣焉盖唯各司其职, 而散布), 句式轮换, 对话带动作礼数.
+6. 转译: 文言定稿后逐句训出真白话, 不漏不重复原文. 写后过 anti-patterns.md 14类自查.
 
 ## Before writing
 1. Pick ONE main 腔 per piece: 论语语录/孟子雄辩/庄子寓言/老子玄言/荀子学者文/韩非刻核/左传微言/史记纪传/诗骚/尚书诰命. No mixing famous lines without 文体理由 (引诗/引古语/论赞).
